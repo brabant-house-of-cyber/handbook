@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820" role="img" aria-labelledby="title desc">
+  <title id="title">Harm from a product security failure travels in two hops</title>
+  <desc id="desc">The customer suffers the direct harm first. It then returns to the manufacturer through liability, fines, contracts, trust, recalls and insurance.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 14 14" refX="11" refY="7" markerWidth="18" markerHeight="18" orient="auto" markerUnits="userSpaceOnUse"><path d="m1 1 11 6-11 6Z" fill="#0f172a"/></marker>
+  </defs>
+
+  <rect x="65" y="250" width="255" height="230" rx="8" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="65" y="250" width="8" height="230" rx="4" fill="#e9a03b"/>
+  <text x="100" y="300" fill="#8a5a12" font-family="'IBM Plex Sans',Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="1.5">START</text>
+  <text x="100" y="350" fill="#0f172a" font-family="'Space Grotesk',Arial,sans-serif" font-size="32" font-weight="700">Product security</text>
+  <text x="100" y="386" fill="#0f172a" font-family="'Space Grotesk',Arial,sans-serif" font-size="32" font-weight="700">failure</text>
+  <text x="100" y="432" fill="#64748b" font-family="'IBM Plex Sans',Arial,sans-serif" font-size="21">The product is operating</text>
+  <text x="100" y="458" fill="#64748b" font-family="'IBM Plex Sans',Arial,sans-serif" font-size="21">under someone else's control.</text>
+
+  <path d="M330 365H424" fill="none" stroke="#0f172a" stroke-width="7" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <rect x="347" y="312" width="62" height="29" rx="14" fill="#fff"/>
+  <text x="378" y="333" text-anchor="middle" fill="#e76f51" font-family="'IBM Plex Sans',Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="1">HOP 1</text>
+
+  <rect x="440" y="175" width="390" height="380" rx="8" fill="#fff8f5" stroke="#e76f51" stroke-width="2"/>
+  <text x="480" y="224" fill="#b3452c" font-family="'IBM Plex Sans',Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="1.5">IMMEDIATE AND DIRECT</text>
+  <text x="480" y="278" fill="#0f172a" font-family="'Space Grotesk',Arial,sans-serif" font-size="35" font-weight="700">Your customer is</text>
+  <text x="480" y="316" fill="#0f172a" font-family="'Space Grotesk',Arial,sans-serif" font-size="35" font-weight="700">harmed first.</text>
+  <line x1="480" y1="350" x2="790" y2="350" stroke="#f3c5b9" stroke-width="1.5"/>
+  <g fill="#334155" font-family="'IBM Plex Sans',Arial,sans-serif" font-size="23">
+    <text x="480" y="397">Operation stops</text>
+    <text x="480" y="438">Data leaks</text>
+    <text x="480" y="479">Machine is damaged</text>
+    <text x="480" y="520">People are endangered</text>
+  </g>
+
+  <path d="M840 365H924" fill="none" stroke="#0f172a" stroke-width="7" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <rect x="850" y="312" width="62" height="29" rx="14" fill="#fff"/>
+  <text x="881" y="333" text-anchor="middle" fill="#c0507a" font-family="'IBM Plex Sans',Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="1">HOP 2</text>
+
+  <rect x="940" y="135" width="395" height="460" rx="8" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="940" y="135" width="8" height="460" rx="4" fill="#c0507a"/>
+  <text x="978" y="184" fill="#96385f" font-family="'IBM Plex Sans',Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="1.5">SLOWER, INDIRECT</text>
+  <text x="978" y="238" fill="#0f172a" font-family="'Space Grotesk',Arial,sans-serif" font-size="35" font-weight="700">The harm returns</text>
+  <text x="978" y="276" fill="#0f172a" font-family="'Space Grotesk',Arial,sans-serif" font-size="35" font-weight="700">to you as manufacturer.</text>
+  <g font-family="'IBM Plex Sans',Arial,sans-serif" font-size="21" fill="#334155">
+    <line x1="978" y1="316" x2="1295" y2="316" stroke="#e5e9ea" stroke-width="1.5"/>
+    <circle cx="984" cy="350" r="4" fill="#c0507a"/><text x="1000" y="356">Liability</text>
+    <circle cx="984" cy="385" r="4" fill="#c0507a"/><text x="1000" y="391">Fines</text>
+    <circle cx="984" cy="420" r="4" fill="#c0507a"/><text x="1000" y="426">Lost contracts</text>
+    <circle cx="984" cy="455" r="4" fill="#c0507a"/><text x="1000" y="461">Brand and trust</text>
+    <circle cx="984" cy="490" r="4" fill="#c0507a"/><text x="1000" y="496">Recall and response</text>
+    <circle cx="984" cy="525" r="4" fill="#c0507a"/><text x="1000" y="531">Insurance</text>
+  </g>
+
+  </svg>

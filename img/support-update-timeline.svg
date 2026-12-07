@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="800" viewBox="0 0 1400 800" role="img" aria-labelledby="title desc">
+  <title id="title">Support and update availability run on two clocks</title>
+  <desc id="desc">The product has a declared support period. Each security update also remains available for ten years after issue, or until the end of support if that is later.</desc>
+
+  <text x="700" y="62" text-anchor="middle" fill="#64748b" font-family="'IBM Plex Sans',Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="2">A SUPPORT PROMISE ENDS ONCE; EACH UPDATE STARTS ITS OWN CLOCK</text>
+
+  <g font-family="'IBM Plex Sans',Arial,sans-serif">
+    <text x="95" y="176" fill="#96385f" font-size="18" font-weight="700" letter-spacing="1.5">PRODUCT CLOCK</text>
+    <text x="95" y="214" fill="#0f172a" font-family="'Space Grotesk',Arial,sans-serif" font-size="31" font-weight="700">Security support period</text>
+    <line x1="275" y1="280" x2="925" y2="280" stroke="#c0507a" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="275" cy="280" r="11" fill="#c0507a"/><circle cx="925" cy="280" r="11" fill="#c0507a"/>
+    <text x="275" y="326" text-anchor="middle" fill="#64748b" font-size="20">support begins</text>
+    <text x="925" y="326" text-anchor="middle" fill="#96385f" font-size="20" font-weight="700">support ends</text>
+    <line x1="925" y1="230" x2="925" y2="690" stroke="#c0507a" stroke-width="2" stroke-dasharray="8 8"/>
+
+    <text x="95" y="430" fill="#347ba4" font-size="18" font-weight="700" letter-spacing="1.5">UPDATE CLOCKS</text>
+
+    <circle cx="365" cy="495" r="10" fill="#5fa8d3"/>
+    <line x1="365" y1="495" x2="925" y2="495" stroke="#5fa8d3" stroke-width="9" stroke-linecap="round"/>
+    <text x="365" y="464" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">update A issued</text>
+    <line x1="760" y1="480" x2="760" y2="510" stroke="#64748b" stroke-width="2"/>
+    <text x="760" y="542" text-anchor="middle" fill="#64748b" font-size="19">10 years from issue</text>
+    <text x="1000" y="502" fill="#334155" font-size="21">Support runs longer,</text>
+    <text x="1000" y="529" fill="#334155" font-size="21">so availability does too.</text>
+
+    <circle cx="720" cy="635" r="10" fill="#2a9d8f"/>
+    <line x1="720" y1="635" x2="1260" y2="635" stroke="#2a9d8f" stroke-width="9" stroke-linecap="round"/>
+    <text x="720" y="604" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">update B issued</text>
+    <line x1="1260" y1="620" x2="1260" y2="650" stroke="#64748b" stroke-width="2"/>
+    <text x="1260" y="683" text-anchor="middle" fill="#18756b" font-size="19" font-weight="700">10 years from issue</text>
+    <text x="1000" y="595" fill="#334155" font-size="21">This clock continues</text>
+    <text x="1000" y="622" fill="#334155" font-size="21">after support ends.</text>
+
+    <rect x="145" y="712" width="1110" height="58" rx="29" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="700" y="748" text-anchor="middle" fill="#0f172a" font-family="'Space Grotesk',Arial,sans-serif" font-size="24" font-weight="600">Keep each update available for 10 years after issue, or for the rest of support if that is longer.</text>
+  </g>
+</svg>
